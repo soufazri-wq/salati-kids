@@ -1,1 +1,13 @@
-{"apkUrl": "https://github.com/soufazri-wq/salati-kids/releases/latest/download/Kids-Prayer.apk", "notes": "تحسين بطاقة التحديث: الأزرار ظاهرة دائمًا.", "versionCode": 17, "versionName": "2.6", "apkSize": 3175890, "apkSha256": "2abbfb802f3b393b5cd09029e14c822fe4bfa0544b8011c5728ca07ff3cfee31"}
+{
+ "versionCode": 18,
+ "versionName": "2.7",
+ "apkUrl": "https://github.com/soufazri-wq/salati-kids/releases/latest/download/Kids-Prayer.apk",
+ "notes": "المحتوى صار يُحدَّث من داخل البرنامج دون تثبيت.",
+ "apkSize": 3184082,
+ "apkSha256": "b1382899bf99c42368c3ba655b589b37aaadf69c7cc69e2707397af07c147e25",
+ "contentVersion": 1,
+ "contentUrl": "https://github.com/soufazri-wq/salati-kids/releases/download/v2.7/Salati-Content.zip",
+ "contentNotes": "حزمة المحتوى الأولى: نفس الدروس والصور والأصوات الحالية.",
+ "contentSize": 2521621,
+ "contentSha256": "f79b264fc37d924c25fcea8b96524abf2f13fc87752baa725583389d0b594758"
+}
